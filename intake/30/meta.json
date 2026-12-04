@@ -1,0 +1,6 @@
+{
+  "url": "https://www.instagram.com/reel/De6ojFtNG3V/",
+  "platform": "instagram",
+  "uploader": "Aristide Benoist",
+  "caption": "Rust, for those asking 🦀\n\nI’ve built a whole custom framework with it: a local server with live reload, HTML templating and components, minifying and renaming CSS, JS and shaders, and delivering websites as static files or with server-side rendering via AWS Lambda or Vercel.\n\nI’ve also built custom asset tools: turning fonts and SVGs into GPU-ready files, processing images, generating SDFs, precomputing morphings and effects at build time, leaving JS and WebGPU very little to do at runtime.\n\n-\n\nMost of the logos and typography in this video were designed by the legendary @brijanpowell. ♥️"
+}
