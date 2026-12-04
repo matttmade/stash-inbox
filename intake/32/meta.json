@@ -1,0 +1,6 @@
+{
+  "url": "https://www.instagram.com/p/De4y8uojayR/",
+  "platform": "instagram",
+  "uploader": "Aristide Benoist",
+  "caption": "Added a WebGPU morphing engine with post-processing effects to my custom Rust framework, plus lazy loading for GPU assets.\n\nNext step: shader-driven text animations, in and out.\n\n#creativecoding #webdesign #frontend #webgpu #rustlang"
+}
